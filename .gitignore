@@ -1,0 +1,21 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Datos generados por la app
+fuentes/
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit
+.streamlit/
+
+# macOS
+.DS_Store
